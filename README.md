@@ -15,7 +15,7 @@ Presentation split: Ominakavsar Abduganieva (74026) presents slides 11-21 (Part 
 
 - GitHub repository: https://github.com/okavsar9-boop/react-fundamentals-presentation-74026
 - PowerPoint presentation: https://github.com/okavsar9-boop/react-fundamentals-presentation-74026/blob/main/B07_React_Fundamentals.pptx
-- YouTube recording: TODO (link will be added after the upload)
+- YouTube recording: https://youtu.be/NDXirwgvbwU
 
 ## Contents
 
