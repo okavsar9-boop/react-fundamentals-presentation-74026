@@ -16,10 +16,12 @@ Presentation split: Ominakavsar Abduganieva (74026) presents slides 11-21 (Part 
 - GitHub repository: https://github.com/okavsar9-boop/react-fundamentals-presentation-74026
 - PowerPoint presentation: https://github.com/okavsar9-boop/react-fundamentals-presentation-74026/blob/main/B07_React_Fundamentals.pptx
 - YouTube recording: https://youtu.be/NDXirwgvbwU
+- PowerPoint (PDF version, viewable in the browser): https://github.com/okavsar9-boop/react-fundamentals-presentation-74026/blob/main/B07_React_Fundamentals.pdf
 
 ## Contents
 
 - `B07_React_Fundamentals.pptx` - the shared team presentation (student IDs 74026 and 64613 are on the title slide).
+- `B07_React_Fundamentals.pdf` - the same presentation as a PDF, so it can be read directly on GitHub.
 - `README.md` - this file.
 
 ## Topics covered (Part 2, slides 11-21)
